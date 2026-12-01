@@ -1,0 +1,9 @@
+01: Capa em fundo grafite: "Sua máquina fica ligada 8 horas. Quantas delas produzem peça boa?" e a explicação de que o OEE mostra a capacidade perdida.
+02: Definição do OEE como Disponibilidade × Performance × Qualidade, com a fórmula e as perdas de cada fator.
+03: Exemplo de um turno de 480 minutos: disponibilidade 87,5%, performance 85,7% e qualidade 95%, resultando em OEE de 71%.
+04: Barra do turno dividida em 60 min de paradas, 60 min de ritmo e pequenas paradas, 18 min de refugo e 342 min de peça boa.
+05: As 6 grandes perdas agrupadas em disponibilidade, performance e qualidade, com a ferramenta Lean indicada para cada uma.
+06: Referência de 85% de OEE como classe mundial do TPM e a recomendação de medir sempre do mesmo jeito, para melhorar e não para punir.
+07: Checklist em 6 passos para começar a medir o OEE no próximo turno.
+08: O olhar da Produlean: medir com a equipe, Pareto das paradas, TPM, SMED, trabalho padronizado e gerenciamento diário.
+09: Chamada final em fundo amarelo: "Qual é o OEE da sua máquina gargalo hoje?" e o convite para salvar o post.

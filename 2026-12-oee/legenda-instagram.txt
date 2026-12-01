@@ -1,0 +1,14 @@
+Sua máquina fica ligada 8 horas. Quantas delas produzem peça boa?
+
+O OEE responde isso com 3 números:
+→ Disponibilidade: quanto tempo ela rodou
+→ Performance: em que ritmo
+→ Qualidade: quanto saiu bom
+
+No exemplo do carrossel, três números que parecem bons (87,5%, 85,7% e 95%) viram um OEE de 71%. São 2h18 por turno que não aparecem no relatório de produção.
+
+No slide 7 está o passo a passo para começar a medir amanhã, com papel e caneta.
+
+Salve este post para usar no próximo turno.
+
+#OEE #LeanManufacturing #TPM #GestaoIndustrial #Produlean

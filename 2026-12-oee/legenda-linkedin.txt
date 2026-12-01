@@ -1,0 +1,11 @@
+Uma máquina com 87,5% de disponibilidade, 85,7% de performance e 95% de qualidade parece bem gerenciada. O OEE dela é 71% (exemplo ilustrativo).
+
+Num turno de 8 horas, isso significa 2h18 sem produzir peça boa: 60 minutos de paradas, 60 minutos de ritmo abaixo do ideal e 18 minutos de refugo. Nenhuma dessas perdas aparece sozinha no relatório de produção.
+
+Por isso o OEE é um dos indicadores mais úteis da gestão industrial: ele junta perdas espalhadas em um número só e mostra onde atacar primeiro. Quebras pedem TPM, setup longo pede SMED, pequenas paradas e refugo pedem trabalho padronizado e análise de causa.
+
+No documento estão o cálculo, as 6 grandes perdas e um checklist para começar a medir no próximo turno.
+
+Pergunta para a gestão: a sua fábrica sabe hoje o OEE da máquina gargalo? E esse número é discutido na reunião diária?
+
+#OEE #LeanManufacturing #TPM #GestaoIndustrial #ExcelenciaOperacional
