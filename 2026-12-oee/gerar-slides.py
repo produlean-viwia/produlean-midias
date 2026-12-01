@@ -18,13 +18,13 @@ for w in (400, 500, 600, 700):
 slides = []
 
 
-def page(n, theme, body, swipe=True):
-    bg, fg, muted = {"dark": (DARK, "#FFFFFF", "#A3A3A3"), "light": (CREAM, DARK, "#5E5E5E"), "yellow": (YEL, DARK, "#3A3A3A")}[theme]
+def page(n, theme, body, swipe=True, bg=""):
+    bgc, fg, muted = {"dark": (DARK, "#FFFFFF", "#A3A3A3"), "light": (CREAM, DARK, "#5E5E5E"), "yellow": (YEL, DARK, "#3A3A3A")}[theme]
     logo = f"{IMG}/logo-produlean-branco.png" if theme == "dark" else f"{IMG}/logo-produlean.png"
     foot = (f'<div style="display:flex;justify-content:space-between;align-items:center;font-size:24px;font-weight:600;color:{muted}">'
             f'<div>@produlean_oficial</div><div>{"Arraste para o lado &#8594;" if swipe else ""}</div></div>')
     html = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>{FF}body{{margin:0}}b{{font-weight:700}}</style></head><body>
-<div style="position:relative;width:{W}px;height:{H}px;background:{bg};overflow:hidden">
+<div style="position:relative;width:{W}px;height:{H}px;background:{bgc};overflow:hidden">{bg}
 <div style="position:relative;width:{W}px;height:{H}px;box-sizing:border-box;padding:88px 88px 80px;color:{fg};font-family:Inter,sans-serif;display:flex;flex-direction:column;justify-content:space-between;gap:36px">
 <div style="display:flex;justify-content:space-between;align-items:center">
 <img src="{logo}" style="height:66px;width:auto;display:block">
@@ -44,12 +44,14 @@ def h2(t, size=64):
 
 
 # 01 capa
+BG = (f'<div style="position:absolute;inset:0;background:url({IMG}/capa-gemba.jpg) center/cover"></div>'
+      f'<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,40,41,.75) 0%,rgba(40,40,41,.35) 12%,rgba(40,40,41,.05) 24%,rgba(40,40,41,.35) 45%,rgba(40,40,41,.93) 62%,rgba(40,40,41,.99) 75%)"></div>')
 page(1, "dark", f'''
-<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:28px">
 {kicker("OEE NA PRÁTICA")}
-<h1 style="margin:0;{HG};font-weight:700;font-size:96px;line-height:1.02;letter-spacing:-2px">Sua máquina fica ligada 8 horas.<br><span style="color:{YEL}">Quantas delas produzem peça boa?</span></h1>
-<p style="margin:0;font-size:34px;line-height:1.4;color:#D8D8D8">O OEE mostra quanto da sua capacidade se perde sem que ninguém perceba. E dá para calcular com papel e caneta.</p>
-</div>''')
+<h1 style="margin:0;{HG};font-weight:700;font-size:84px;line-height:1.02;letter-spacing:-2px">Sua máquina fica ligada 8 horas.<br><span style="color:{YEL}">Quantas delas produzem peça boa?</span></h1>
+<p style="margin:0;font-size:31px;line-height:1.4;color:#D8D8D8">O OEE mostra quanto da sua capacidade se perde sem que ninguém perceba.</p>
+</div>''', bg=BG)
 
 # 02 o que é
 cards = "".join(
