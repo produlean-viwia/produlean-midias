@@ -7,12 +7,13 @@ Um exemplo com números ilustrativos:
 • 2 operadores parados × R$ 35/h = R$ 70/h
 • Total: R$ 550 por hora parada
 
-Nesse exemplo, 1 hora de parada por dia em 22 dias úteis soma cerca de R$ 12 mil no mês. E isso sem contar a hora extra, o refugo na partida e o atraso na entrega.
+E isso sem contar a hora extra, o refugo na partida e o atraso na entrega.
 
 Um cuidado: esse peso vale para o gargalo. Fora dele, a conta muda.
 
 É esse número que transforma o OEE de indicador em decisão financeira.
 
-Pergunta para a gestão: vocês sabem quanto custa uma hora parada no gargalo da sua operação?
+Então, quanto custaram as horas paradas do seu gargalo no último mês?
+E se o seu cliente soubesse desse valor, ele aceitaria pagar por ele?
 
 #CustosIndustriais #GestãoIndustrial #LeanManufacturing #OEE
