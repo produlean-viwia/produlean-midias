@@ -1,0 +1,18 @@
+Quanto custa, em reais, uma hora de parada no gargalo da sua fábrica?
+
+Em muitas indústrias essa resposta não existe. Sem ela, fica difícil priorizar manutenção, setup e investimento.
+
+Um exemplo com números ilustrativos:
+• Máquina gargalo: 60 peças/h × R$ 8 de margem de contribuição = R$ 480/h
+• 2 operadores parados × R$ 35/h = R$ 70/h
+• Total: R$ 550 por hora parada
+
+Nesse exemplo, 1 hora de parada por dia em 22 dias úteis soma cerca de R$ 12 mil no mês. E isso sem contar a hora extra, o refugo na partida e o atraso na entrega.
+
+Um cuidado: esse peso vale para o gargalo. Fora dele, a conta muda.
+
+É esse número que transforma o OEE de indicador em decisão financeira.
+
+Pergunta para a gestão: vocês sabem quanto custa uma hora parada no gargalo da sua operação?
+
+#CustosIndustriais #GestãoIndustrial #LeanManufacturing #OEE

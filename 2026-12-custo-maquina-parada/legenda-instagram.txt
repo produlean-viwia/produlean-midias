@@ -1,0 +1,16 @@
+Quanto custa 1 hora de máquina parada na sua fábrica?
+Quase ninguém tem esse número na ponta da língua. E é ele que mostra o tamanho real de cada parada.
+
+A conta, com números de exemplo:
+▪️ Máquina gargalo: 60 peças/h × R$ 8 de margem de contribuição = R$ 480
+▪️ 2 operadores parados × R$ 35/h = R$ 70
+➡️ Total: R$ 550 por hora
+
+E ainda ficam de fora a hora extra para recuperar, o refugo na partida e o atraso para o cliente.
+Atenção: se a máquina não for o gargalo, a conta muda.
+
+Salve este vídeo e faça a conta com os números da sua fábrica.
+
+Série Custo em 60 s.
+
+#custosindustriais #gestaoindustrial #leanmanufacturing #OEE #produlean
