@@ -63,7 +63,7 @@ page(1, "dark", f'''
 {kicker("PROGRAMA +IDEIAS · ANGELGRES")}
 <h1 style="{H1};font-size:88px;line-height:1.02;letter-spacing:-2px">Ideia de chão de fábrica <span style="color:{YEL}">vira resultado. E vira prêmio.</span></h1>
 <p style="margin:0;font-size:32px;line-height:1.4;color:#D8D8D8">Encerramento do 4º ciclo do programa de melhorias da Angelgres.</p>
-</div>''', bgimg=f"{IMG}/p1.jpg", bgpos="center 30%")
+</div>''', bgimg=f"{IMG}/p1-blur.jpg", bgpos="center 30%")
 
 # 02 numeros
 tiles = "".join(
@@ -107,10 +107,10 @@ page(6, "yellow", f'''
 {kicker("PREMIAÇÃO", DARK, YEL)}
 <h2 style="{H1};font-size:62px">Reconhecer fecha o ciclo e puxa o próximo</h2>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
-<div style="height:330px;border-radius:18px;background:url({IMG}/p1.jpg) center 55%/cover"></div>
-<div style="height:330px;border-radius:18px;background:url({IMG}/p2.jpg) center 55%/cover"></div>
-<div style="height:330px;border-radius:18px;background:url({IMG}/p3.jpg) center 50%/cover"></div>
-<div style="height:330px;border-radius:18px;background:url({IMG}/p4.jpg) center 50%/cover"></div>
+<div style="height:330px;border-radius:18px;background:url({IMG}/p1-blur.jpg) center 55%/cover"></div>
+<div style="height:330px;border-radius:18px;background:url({IMG}/p2-blur.jpg) center 55%/cover"></div>
+<div style="height:330px;border-radius:18px;background:url({IMG}/p3-blur.jpg) center 50%/cover"></div>
+<div style="height:330px;border-radius:18px;background:url({IMG}/p4-blur.jpg) center 50%/cover"></div>
 </div>
 <div style="font-size:27px;line-height:1.4;color:{DARK}">Parabéns aos premiados e a todos que colocaram uma ideia no quadro.</div>
 </div>''')
