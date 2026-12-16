@@ -1,0 +1,17 @@
+Desde 16/12, a jornada máxima é de 42 horas semanais. Em 16/12/2027, cai para 40. Para a indústria, isso significa 4,5% menos horas por pessoa agora e 9,1% daqui a um ano, com o salário-hora 4,8% mais caro (divisor de 220 para 210).
+
+Contratar ou ampliar a hora extra são as respostas mais rápidas, e as mais caras. Antes delas, vale olhar para onde a capacidade se perde todos os dias:
+
+1. OEE no gargalo. Num exemplo com OEE de 71%, subir para 74,4% mantém a mesma produção em 42 horas.
+2. SMED. Dois setups de 60 minutos por dia, cortados pela metade, devolvem 5 horas por semana à máquina.
+3. Balanceamento e trabalho padronizado. Com a escala 5×2 e jornadas de até 8h24, o takt e a distribuição dos postos precisam ser refeitos.
+
+No documento estão a conta completa e um checklist para a primeira semana (números ilustrativos).
+
+Pergunta para a gestão: a sua fábrica já calculou a capacidade nova de cada gargalo para janeiro?
+
+Se quiser fazer essa conta com a gente, a Produlean pode ajudar. Fale conosco por mensagem.
+
+Conteúdo informativo. Consulte sua contabilidade ou assessoria jurídica.
+
+#EnsinaLean #LeanManufacturing #GestaoIndustrial #OEE #ExcelenciaOperacional

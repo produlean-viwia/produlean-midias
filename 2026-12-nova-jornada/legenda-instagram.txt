@@ -1,0 +1,14 @@
+A jornada de 42 horas começou na quarta (16/12). E a pergunta da gestão é uma só: como produzir o mesmo com menos horas?
+
+A conta é direta: 4,5% menos horas por pessoa agora e 9,1% em dezembro de 2027. E a hora ficou 4,8% mais cara.
+
+A boa notícia: a capacidade que falta costuma estar dentro da fábrica, nas perdas.
+→ OEE no gargalo: no nosso exemplo, +3,4 pontos pagam as 2 horas
+→ SMED: setups mais curtos devolvem horas à produção
+→ Balanceamento: o turno mudou de tamanho, e o takt também
+
+No slide 8 está o checklist para a primeira semana. Salve para usar.
+
+Quer fazer essa conta na sua fábrica? A Produlean ajuda: chama a gente no direct.
+
+#EnsinaLean #LeanManufacturing #Escala5x2 #OEE #GestaoIndustrial

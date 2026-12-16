@@ -1,0 +1,10 @@
+01: Capa com foto de dois profissionais observando um motor no chão de fábrica. Título: Menos horas, mesma produção: 3 alavancas Lean para a nova jornada.
+02: A regra em 4 números: 42 horas semanais desde 16/12/2026, 2 folgas, até 8h24 por dia em 5 dias sem hora extra até 15/12/2027, e 40 horas a partir de 16/12/2027.
+03: A conta da capacidade: menos 4,5% de horas por pessoa agora e menos 9,1% em dezembro de 2027. Exemplo: salário-hora de R$ 13,64 para R$ 14,29, mais 4,8%.
+04: Onde está a capacidade: as perdas do turno. Três alavancas: OEE no gargalo, SMED, balanceamento e trabalho padronizado.
+05: Alavanca 1: OEE de 71% em 44 horas precisa chegar a 74,4% para manter a produção em 42 horas. Exemplo ilustrativo.
+06: Alavanca 2, SMED: cortar 30 minutos de dois setups diários devolve 5 horas por semana.
+07: Alavanca 3, balanceamento: foto de uma reunião de equipe revisando rotas e postos. Recalcular o takt e o trabalho padronizado.
+08: Checklist em 6 passos para a primeira semana da nova jornada.
+09: O olhar da Produlean: reduzir jornada não precisa reduzir produção, precisa reduzir desperdício.
+10: Chamada final em fundo amarelo e base legal: EC 141/2026, Decreto 13.173/2026 e ADIs 8.041 e 8.042 no STF.
