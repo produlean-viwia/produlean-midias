@@ -73,7 +73,7 @@ page(5, "dark", f'''
 <div style="{HG};font-weight:700;font-size:56px;color:{YEL}">&#8594;</div>
 <div style="flex:1;background:{YEL};color:{DARK};border-radius:18px;padding:22px;text-align:center"><div style="font-size:21px;font-weight:600">mesma produção</div><div style="{HG};font-weight:700;font-size:80px">74,4%</div><div style="font-size:21px;font-weight:600">em 42 h</div></div></div>
 <div style="font-size:28px;line-height:1.45;color:#E2E2E2">No exemplo do nosso post de OEE, <b style="color:#FFFFFF">+3,4 pontos</b> compensam a jornada nova. Em 2027, com 40 h, serão +7 pontos.</div>
-<div style="display:flex;flex-direction:column;gap:12px">{bullets(["Pareto das paradas do gargalo, toda semana", "Atacar as pequenas paradas, que ninguém anota", "TPM nas máquinas que mais quebram"], size=27)}</div>
+<div style="display:flex;flex-direction:column;gap:12px">{bullets(["Paradas que ninguém registra", "Pequenas paradas e perda de velocidade", "Quebras que se repetem nas mesmas máquinas"], size=27)}</div>
 <div style="font-size:21px;color:#A3A3A3">Exemplo ilustrativo.</div>
 </div>''')
 
@@ -85,7 +85,7 @@ page(6, "light", f'''
 <div style="background:{DARK};color:#FFFFFF;border-radius:18px;padding:26px 28px;display:flex;flex-direction:column;gap:10px">
 <div style="font-size:21px;font-weight:700;letter-spacing:2px;color:{YEL}">EXEMPLO</div>
 <div style="font-size:28px;line-height:1.45">2 setups de 60 min por dia. Cortando 30 min de cada, a máquina ganha <b style="color:{YEL}">5 horas por semana</b>: mais que as 2 horas que a jornada tirou.</div></div>
-<div style="display:flex;flex-direction:column;gap:12px">{bullets(["Filme um setup e separe o que dá para fazer com a máquina rodando", "Prepare ferramentas e materiais antes de parar", "Padronize e treine a nova sequência"], color="#3F3F3F", dot=DARK, size=27)}</div>
+<div style="display:flex;flex-direction:column;gap:12px">{bullets(["Setup sem tempo padrão definido", "Máquina parada esperando ferramenta, material ou liberação", "Cada turno faz a troca de um jeito"], color="#3F3F3F", dot=DARK, size=27)}</div>
 </div>''')
 
 # 07 alavanca 3 balanceamento
@@ -94,16 +94,16 @@ page(7, "dark", f'''
 {kicker("ALAVANCA 3 · BALANCEAMENTO")}
 {h2(f"O turno mudou de tamanho. <span style='color:{YEL}'>O balanceamento também precisa mudar.</span>", 54)}
 {foto("reuniao-rotas.jpg", 340, "50% 45%", "Revisão de rotas e postos com o time")}
-<div style="display:flex;flex-direction:column;gap:12px">{bullets(["Recalcule o takt com o tempo disponível novo", "Redistribua as tarefas entre os postos e elimine a espera", "Atualize o trabalho padronizado de cada posto"], size=27)}</div>
+<div style="display:flex;flex-direction:column;gap:12px">{bullets(["O takt de ontem não vale para janeiro", "Postos sobrecarregados ao lado de postos esperando", "Padrões de trabalho escritos para a jornada de 44 h"], size=27)}</div>
 </div>''')
 
 # 08 checklist salvável
-items = ["Calcule a <b>capacidade nova</b> de cada gargalo (horas × OEE)",
-         "Compare com a <b>demanda de janeiro</b>",
-         "Faça o <b>Pareto das paradas</b> do gargalo",
-         "<b>Cronometre os setups</b> das máquinas críticas",
-         "Refaça o <b>takt e o balanceamento</b> para a escala 5×2",
-         "<b>Hora extra só como plano B</b>: ela ficou 4,8% mais cara"]
+items = ["Qual é a <b>capacidade nova</b> de cada gargalo?",
+         "Ela cobre a <b>demanda de janeiro</b>?",
+         "Quais <b>paradas</b> mais roubam horas do gargalo?",
+         "Quantas horas por semana vão para <b>setup</b>?",
+         "O <b>takt e os postos</b> já estão ajustados à escala 5×2?",
+         "Quanto custaria cobrir a diferença com <b>hora extra</b>?"]
 chk = "".join(
     f'<div style="display:flex;gap:20px;align-items:center;background:#FFFFFF;border-radius:16px;padding:18px 22px">'
     f'<div style="flex:0 0 52px;height:52px;border-radius:12px;background:{DARK};color:{YEL};{HG};font-weight:700;font-size:28px;display:flex;align-items:center;justify-content:center">{i}</div>'
@@ -111,8 +111,8 @@ chk = "".join(
     for i, t in enumerate(items, 1))
 page(8, "yellow", f'''
 <div style="display:flex;flex-direction:column;gap:20px">
-{kicker("SALVE E USE NA PRIMEIRA SEMANA", DARK, YEL)}
-{h2("Checklist da nova jornada", 64)}
+{kicker("DIAGNÓSTICO RÁPIDO", DARK, YEL)}
+{h2("6 perguntas que a gestão precisa responder até janeiro", 58)}
 <div style="display:flex;flex-direction:column;gap:11px">{chk}</div>
 </div>''')
 
@@ -131,8 +131,8 @@ page(9, "dark", f'''
 page(10, "yellow", f'''
 <div style="display:flex;flex-direction:column;gap:28px">
 <h2 style="margin:0;{HG};font-weight:700;font-size:76px;line-height:1.02;letter-spacing:-2px">Sua fábrica já sabe de onde vêm as 2 horas?</h2>
-<p style="margin:0;font-size:31px;line-height:1.4;color:{DARK}">Comece pelo checklist do slide 8. Quer fazer a conta e o plano com a gente? Chame no direct.</p>
-<div style="align-self:flex-start;background:{DARK};color:#FFFFFF;border-radius:999px;padding:22px 40px;font-size:31px;font-weight:700">Salve este post <span style="color:{YEL}">&#8594;</span></div>
+<p style="margin:0;font-size:31px;line-height:1.4;color:{DARK}">Se alguma pergunta do slide 8 ficou sem resposta, é por ela que a gente começa. Chame no direct.</p>
+<div style="align-self:flex-start;background:{DARK};color:#FFFFFF;border-radius:999px;padding:22px 40px;font-size:31px;font-weight:700">Chame no direct <span style="color:{YEL}">&#8594;</span></div>
 <div style="border-top:2px solid rgba(40,40,41,.25);padding-top:16px;font-size:20px;line-height:1.45;color:#3A3A3A"><b>Base legal:</b> Emenda Constitucional 141/2026; Decreto 13.173/2026; STF, ADIs 8.041 e 8.042 (liminar de 12/11/2026, referendada pelo Plenário em 15/12/2026). Conteúdo informativo. Consulte sua contabilidade ou assessoria jurídica.</div>
 </div>''', swipe=False)
 
