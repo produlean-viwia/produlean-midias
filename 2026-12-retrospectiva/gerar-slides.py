@@ -29,9 +29,9 @@ page(1, "dark", f'''
 page(2, "dark", f'''
 <div style="display:flex;flex-direction:column;gap:22px">
 {kicker("O ANO EM NÚMEROS")}
-<div style="display:flex;gap:16px">{stat("19", "empresas atendidas em consultoria")}{stat("2", "países: Brasil e Portugal")}</div>
+<div style="display:flex;gap:16px">{stat("18", "empresas atendidas em consultoria")}{stat("2", "países: Brasil e Portugal")}</div>
 <div style="display:flex;gap:16px">{stat("+1.800", "horas de consultoria nas empresas", size=96)}</div>
-<div style="display:flex;gap:16px">{stat("18", "consultorias individuais para empresários")}{stat("3", "consultores: Maicon, Gislaine e Vitor", size=110)}</div>
+<div style="display:flex;gap:16px">{stat("18", "consultorias individuais para empresários")}{stat("6", "especialistas no time Produlean", size=110)}</div>
 </div>''')
 
 # 03 no gemba
@@ -61,35 +61,40 @@ page(4, "dark", f'''
 <div style="display:flex;flex-wrap:wrap;gap:10px">{chips}</div>
 </div>''')
 
-# 05 resultados (anônimos)
-res = [("1h20 → 54 min", "no tempo de montagem de um conjunto, depois de um kaizen"),
-       ("20–30% → 8%", "de desperdício numa linha de produção de alimentos"),
-       ("1 linha nova", "de montagem entregue e rodando com gerenciamento diário"),
-       ("10 procedimentos", "estruturados para a certificação de produto de um cliente")]
+# 05 destaques: cases já publicados (Plascin e Moldemaq) + treinamentos (Trello)
+res = [("+198,9%", "de produtividade por operador no kaizen do acabamento", "Case Plascin"),
+       ("+52%", "de capacidade na montagem: de 520 para 792 máquinas por ano", "Case Moldemaq"),
+       ("130 → 90 min", "na montagem do motor, com 40% menos área", "Case Moldemaq"),
+       ("+50", "treinamentos e turmas: GD, 5S, kanban, kaizen, A3, Lean Thinking", "Em 2026")]
 cards = "".join(
-    f'<div style="background:#FFFFFF;border-radius:18px;padding:22px 26px;display:flex;flex-direction:column;gap:4px">'
-    f'<div style="{HG};font-weight:700;font-size:52px;letter-spacing:-1px;line-height:1.05">{n}</div>'
-    f'<div style="font-size:25px;line-height:1.35;color:#3F3F3F">{t}</div></div>' for n, t in res)
+    f'<div style="background:#FFFFFF;border-radius:18px;padding:20px 26px;display:flex;flex-direction:column;gap:4px">'
+    f'<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px"><div style="{HG};font-weight:700;font-size:56px;letter-spacing:-1px;line-height:1.05">{n}</div>'
+    f'<div style="font-size:19px;font-weight:700;letter-spacing:1px;color:#5E5E5E;white-space:nowrap">{tag.upper()}</div></div>'
+    f'<div style="font-size:25px;line-height:1.35;color:#3F3F3F">{t}</div></div>' for n, t, tag in res)
 page(5, "yellow", f'''
 <div style="display:flex;flex-direction:column;gap:18px">
-{kicker("ALGUNS RESULTADOS DO ANO", DARK, YEL)}
+{kicker("DESTAQUES DO ANO", DARK, YEL)}
 <div style="display:flex;flex-direction:column;gap:12px">{cards}</div>
-<div style="font-size:20px;color:#3A3A3A">Resultados de clientes, apresentados sem identificação.</div>
+<div style="font-size:20px;color:#3A3A3A">Resultados dos cases publicados com autorização dos clientes.</div>
 </div>''')
 
-# 06 além dos clientes
-proj = [("Trilha Analista de Melhoria Contínua", "Formação com a SATC, lançada em agosto, com turmas em 2027"),
-        ("Plataforma de OEE da Produlean", "Software próprio de OEE e paradas, testado em clientes"),
-        ("Palestras e formações abertas", "Kaizen, produtividade e 5S levados a times inteiros")]
-pc = "".join(
-    f'<div style="display:flex;gap:20px;align-items:flex-start"><div style="flex:0 0 14px;height:14px;margin-top:14px;background:{YEL};border-radius:3px"></div>'
-    f'<div style="display:flex;flex-direction:column;gap:4px"><div style="{HG};font-weight:700;font-size:36px">{t}</div>'
-    f'<div style="font-size:26px;line-height:1.4;color:#C9C9C9">{d}</div></div></div>' for t, d in proj)
+# 06 o time
+time = [("Maicon Oliveira", "Sócio · Lean Manufacturing e gestão industrial"),
+        ("Gislaine Teixeira", "Sócia · Custos, finanças e planejamento"),
+        ("Vitor Hugo", "Consultor · Implementação Lean"),
+        ("Milton Sakahara", "Parceiro · Lean, com carreira na Toyota"),
+        ("Rogério Glaser", "Parceiro · TPM, mais de 30 anos de experiência"),
+        ("Sidney Sataki", "Consultor sênior · Lean")]
+tc = "".join(
+    f'<div style="width:calc(50% - 8px);box-sizing:border-box;border:2px solid #3A3A3A;border-radius:18px;padding:22px 22px;display:flex;flex-direction:column;gap:8px">'
+    f'<div style="width:54px;height:54px;border-radius:50%;background:{YEL};color:{DARK};{HG};font-weight:700;font-size:24px;display:flex;align-items:center;justify-content:center">{"".join(w[0] for w in n.split()[:2])}</div>'
+    f'<div style="{HG};font-weight:700;font-size:31px;line-height:1.1">{n}</div>'
+    f'<div style="font-size:22px;line-height:1.35;color:#C9C9C9">{r}</div></div>' for n, r in time)
 page(6, "dark", f'''
-<div style="display:flex;flex-direction:column;gap:30px">
-{kicker("ALÉM DOS PROJETOS")}
-{h2("2026 também foi ano de construir o que vem a seguir", 58)}
-<div style="display:flex;flex-direction:column;gap:26px">{pc}</div>
+<div style="display:flex;flex-direction:column;gap:24px">
+{kicker("UM TIME QUE CRESCEU")}
+{h2(f"Um time de <span style='color:{YEL}'>seis especialistas</span> no chão de fábrica", 54)}
+<div style="display:flex;flex-wrap:wrap;gap:16px">{tc}</div>
 </div>''')
 
 # 07 pessoas
@@ -102,11 +107,21 @@ page(7, "light", f'''
 </div>''')
 
 # 08 2027
+fr = [("Plataforma de OEE Produlean", "Software próprio para enxergar paradas e perdas em tempo real"),
+      ("Mais parcerias de consultoria", "Um time maior para atender com excelência em mais frentes"),
+      ("Trilha Analista de Melhoria Contínua", "Primeiras turmas com a SATC")]
+fc = "".join(
+    f'<div style="display:flex;gap:20px;align-items:flex-start"><div style="flex:0 0 14px;height:14px;margin-top:14px;background:{YEL};border-radius:3px"></div>'
+    f'<div style="display:flex;flex-direction:column;gap:2px"><div style="{HG};font-weight:700;font-size:33px">{t}</div>'
+    f'<div style="font-size:24px;line-height:1.4;color:#C9C9C9">{d}</div></div></div>' for t, d in fr)
+chips = "".join(f'<div style="background:{YEL};color:{DARK};border-radius:999px;padding:9px 20px;font-size:23px;font-weight:700">{c}</div>' for c in ["Redução de estoques", "Redução de custos", "Aumento de produtividade", "Implantação de melhorias"])
 page(8, "dark", f'''
-<div style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-direction:column;gap:24px">
 {kicker("E 2027?")}
-{h2(f"Os primeiros clientes <span style='color:{YEL}'>já renovaram.</span>", 72)}
-<div style="font-size:30px;line-height:1.5;color:#E2E2E2">Começamos o ano com contratos renovados, novas turmas de formação e a plataforma de OEE ganhando forma. A agenda de 2027 já está aberta.</div>
+{h2(f"Um 2027 <span style='color:{YEL}'>ainda mais forte</span> pela frente", 66)}
+<div style="display:flex;flex-direction:column;gap:20px">{fc}</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">{chips}</div>
+<div style="font-size:25px;line-height:1.45;color:#E2E2E2">Ajudando a indústria a produzir mais com menos, inclusive na nova jornada de trabalho.</div>
 </div>''')
 
 # 09 CTA
@@ -115,7 +130,7 @@ page(9, "yellow", f'''
 <h2 style="margin:0;{HG};font-weight:700;font-size:80px;line-height:1.02;letter-spacing:-2px">A sua fábrica vai estar na retrospectiva de 2027?</h2>
 <p style="margin:0;font-size:32px;line-height:1.4;color:{DARK}">Conte para a gente onde está o desafio. Chame no direct.</p>
 <div style="align-self:flex-start;background:{DARK};color:#FFFFFF;border-radius:999px;padding:22px 40px;font-size:31px;font-weight:700">Chame no direct <span style="color:{YEL}">&#8594;</span></div>
-<div style="font-size:26px;font-weight:600">Maicon Oliveira · Gislaine Teixeira · Vitor Hugo</div>
+<div style="font-size:26px;font-weight:600">Time Produlean · Gestão em Manufatura</div>
 </div>''', swipe=False)
 
 exec(open("/home/claude/retro/base_tail.py").read())

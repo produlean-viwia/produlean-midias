@@ -1,19 +1,20 @@
 Retrospectiva 2026 da Produlean.
 
-Em 2026, nosso time (Maicon Oliveira, Gislaine Teixeira e Vitor Hugo) esteve em 19 empresas, no Brasil e em Portugal, somando mais de 1.800 horas de consultoria dentro das fábricas, além de 18 consultorias individuais para empresários.
+Em 2026, estivemos em 18 empresas, no Brasil e em Portugal, somando mais de 1.800 horas de consultoria dentro das fábricas, além de 18 consultorias individuais para empresários.
 
 No gemba, isso virou:
 → mais de 25 kaizens conduzidos ou acompanhados
+→ mais de 50 treinamentos e turmas (Gerenciamento Diário, 5S, kanban, kaizen, A3, Lean Thinking)
 → 10 mapas de fluxo de valor
 → gerenciamento diário implantado ou reformulado em pelo menos 9 empresas
-→ 5S implantado ou auditado em mais de 10 empresas
-→ 5 programas de ideias e kaizen rodando com a operação
 
-Entre os resultados do ano, sem identificar os clientes: um tempo de montagem que caiu de 1h20 para 54 minutos, uma linha de alimentos que saiu de 20–30% de desperdício para cerca de 8% e uma nova linha de montagem entregue rodando com gestão visual.
+Nos cases publicados no ano: +198,9% de produtividade por operador no kaizen do acabamento da Plascin e +52% de capacidade na montagem da Moldemaq, de 520 para 792 máquinas por ano.
 
-Também foi o ano de lançar a Trilha Analista de Melhoria Contínua com a SATC e de testar em clientes a nossa plataforma de OEE.
+O time também cresceu. Hoje somos seis especialistas: Maicon Oliveira, Gislaine Teixeira, Vitor Hugo, Milton Sakahara, Rogério Glaser e Sidney Sataki.
 
-14 setores diferentes nos lembraram a mesma coisa: os números são das pessoas que fazem a melhoria acontecer. Obrigado a cada cliente e parceiro que caminhou com a gente.
+E 2027 vem ainda mais forte: a plataforma de OEE da Produlean, a ampliação das parcerias de consultoria e as primeiras turmas da Trilha Analista de Melhoria Contínua com a SATC. Tudo com o mesmo foco: redução de estoques, redução de custos, aumento de produtividade e implantação de melhorias, ajudando a indústria a produzir mais com menos, inclusive na nova jornada de trabalho.
+
+Obrigado a cada cliente e parceiro que caminhou com a gente em 2026.
 
 Pergunta para a gestão: qual foi o maior ganho de produtividade da sua operação em 2026, e qual vai ser o de 2027?
 
