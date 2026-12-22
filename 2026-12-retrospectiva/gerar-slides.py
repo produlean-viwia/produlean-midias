@@ -21,17 +21,17 @@ CAPA = (f'<div style="position:absolute;inset:0;background:#000 url({IMG}/palest
 page(1, "dark", f'''
 <div style="display:flex;flex-direction:column;gap:26px;margin-top:auto">
 {selo("dark", big=True)}
-<h1 style="margin:0;{HG};font-weight:700;font-size:96px;line-height:1;letter-spacing:-3px">2026 no <span style="color:{YEL}">chão de fábrica</span></h1>
-<div style="font-size:32px;line-height:1.4;color:#E2E2E2">O ano da Produlean em números, do Brasil a Portugal.</div>
+<h1 style="margin:0;{HG};font-weight:700;font-size:96px;line-height:1;letter-spacing:-3px">2026 no <span style="color:{YEL}">gemba</span></h1>
+<div style="font-size:32px;line-height:1.4;color:#E2E2E2">Presentes nos nossos clientes, do Brasil a Portugal.</div>
 </div>''', bg=CAPA)
 
 # 02 os grandes números
 page(2, "dark", f'''
 <div style="display:flex;flex-direction:column;gap:22px">
 {kicker("O ANO EM NÚMEROS")}
-<div style="display:flex;gap:16px">{stat("18", "empresas atendidas em consultoria")}{stat("2", "países: Brasil e Portugal")}</div>
-<div style="display:flex;gap:16px">{stat("+1.800", "horas de consultoria nas empresas", size=96)}</div>
-<div style="display:flex;gap:16px">{stat("18", "consultorias individuais para empresários")}{stat("6", "especialistas no time Produlean", size=110)}</div>
+<div style="display:flex;gap:16px">{stat("18", "empresas atendidas")}{stat("2", "países: Brasil e Portugal")}</div>
+<div style="display:flex;gap:16px">{stat("+1.800", "horas de presença no gemba", size=96)}</div>
+<div style="display:flex;gap:16px">{stat("18", "atendimentos individuais a empresários")}{stat("6", "especialistas no time Produlean", size=110)}</div>
 </div>''')
 
 # 03 no gemba
@@ -62,9 +62,9 @@ page(4, "dark", f'''
 </div>''')
 
 # 05 destaques: cases já publicados (Plascin e Moldemaq) + treinamentos (Trello)
-res = [("+198,9%", "de produtividade por operador no kaizen do acabamento", "Case Plascin"),
-       ("+52%", "de capacidade na montagem: de 520 para 792 máquinas por ano", "Case Moldemaq"),
-       ("130 → 90 min", "na montagem do motor, com 40% menos área", "Case Moldemaq"),
+res = [("+198,9%", "de produtividade por operador no kaizen do acabamento", "Indústria de plásticos"),
+       ("+52%", "de capacidade na montagem: de 520 para 792 máquinas por ano", "Fabricante de máquinas"),
+       ("−67%", "de mão de obra no início do processo de capas e lâminas, depois de um kaizen", "Indústria de base florestal"),
        ("+50", "treinamentos e turmas: GD, 5S, kanban, kaizen, A3, Lean Thinking", "Em 2026")]
 cards = "".join(
     f'<div style="background:#FFFFFF;border-radius:18px;padding:20px 26px;display:flex;flex-direction:column;gap:4px">'
@@ -75,40 +75,54 @@ page(5, "yellow", f'''
 <div style="display:flex;flex-direction:column;gap:18px">
 {kicker("DESTAQUES DO ANO", DARK, YEL)}
 <div style="display:flex;flex-direction:column;gap:12px">{cards}</div>
-<div style="font-size:20px;color:#3A3A3A">Resultados dos cases publicados com autorização dos clientes.</div>
+<div style="font-size:20px;color:#3A3A3A">Resultados de clientes, apresentados sem identificação.</div>
 </div>''')
 
 # 06 o time
-time = [("Maicon Oliveira", "Sócio · Lean Manufacturing e gestão industrial"),
-        ("Gislaine Teixeira", "Sócia · Custos, finanças e planejamento"),
-        ("Vitor Hugo", "Consultor · Implementação Lean"),
-        ("Milton Sakahara", "Parceiro · Lean, com carreira na Toyota"),
-        ("Rogério Glaser", "Parceiro · TPM, mais de 30 anos de experiência"),
-        ("Sidney Sataki", "Consultor sênior · Lean")]
-tc = "".join(
-    f'<div style="width:calc(50% - 8px);box-sizing:border-box;border:2px solid #3A3A3A;border-radius:18px;padding:22px 22px;display:flex;flex-direction:column;gap:8px">'
-    f'<div style="width:54px;height:54px;border-radius:50%;background:{YEL};color:{DARK};{HG};font-weight:700;font-size:24px;display:flex;align-items:center;justify-content:center">{"".join(w[0] for w in n.split()[:2])}</div>'
-    f'<div style="{HG};font-weight:700;font-size:31px;line-height:1.1">{n}</div>'
-    f'<div style="font-size:22px;line-height:1.35;color:#C9C9C9">{r}</div></div>' for n, r in time)
+time = [("Maicon Oliveira", "t-maicon.jpg", "Sócio · Lean Manufacturing", "Kaizens em mais de 60 empresas, no Brasil e em Portugal", ""),
+        ("Gislaine Teixeira", "t-gislaine.jpg", "Sócia · Custos e gestão financeira", "MBA pela FGV e mais de 50 empresas assessoradas", ""),
+        ("Vitor Hugo", "t-vitor.jpg", "Analista · Lean, SGQ e Six Sigma", "Master Black Belt Lean Seis Sigma; pós em Produção, Qualidade e Segurança do Trabalho", ""),
+        ("Milton Sakahara", "t-milton.jpg", "Gestão de estoques e PCP Lean", "33 anos de experiência, Toyota do Brasil; instrutor certificado pela Toyota do Japão", ""),
+        ("Rogério Glaser", "t-rogerio.jpg", "TPM", "Instrutor internacional formado no Japão; mestre pela FGV-SP; autor de A Fantástica Revolução dos 100 Dias", ""),
+        ("Sidney Satake", "t-sidney.jpg", "Consultor sênior · Lean", "Toyota do Brasil e Hyundai-CAOA; Sistema Toyota de Produção desde 2001", "NOVO MEMBRO")]
+def avatar(n, f):
+    if f:
+        return f'<div style="flex:0 0 104px;height:104px;border-radius:50%;background:#555 url({IMG}/{f}) 50% 30%/cover;border:3px solid {YEL}"></div>'
+    ini = "".join(w[0] for w in n.split()[:2])
+    return f'<div style="flex:0 0 104px;height:104px;border-radius:50%;background:{YEL};color:{DARK};{HG};font-weight:700;font-size:40px;display:flex;align-items:center;justify-content:center">{ini}</div>'
+def card(n, f, r, d, tag):
+    t = f'<div style="align-self:flex-start;background:{YEL};color:{DARK};border-radius:6px;padding:2px 10px;font-size:16px;font-weight:800;letter-spacing:1.5px">{tag}</div>' if tag else ""
+    dd = f'<div style="font-size:18px;line-height:1.35;color:#BDBDBD">{d}</div>' if d else ""
+    return (f'<div style="width:calc(50% - 7px);box-sizing:border-box;border:2px solid #3A3A3A;border-radius:18px;padding:16px 16px;display:flex;gap:14px;align-items:center">'
+            f'{avatar(n, f)}<div style="display:flex;flex-direction:column;gap:5px">{t}'
+            f'<div style="{HG};font-weight:700;font-size:27px;line-height:1.1">{n}</div>'
+            f'<div style="font-size:19px;font-weight:700;line-height:1.3;color:{YEL}">{r}</div>{dd}</div></div>')
+tc = "".join(card(*x) for x in time)
 page(6, "dark", f'''
-<div style="display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:20px">
 {kicker("UM TIME QUE CRESCEU")}
-{h2(f"Um time de <span style='color:{YEL}'>seis especialistas</span> no chão de fábrica", 54)}
-<div style="display:flex;flex-wrap:wrap;gap:16px">{tc}</div>
+{h2(f"Seis especialistas <span style='color:{YEL}'>presentes no gemba</span>", 54)}
+<div style="display:flex;flex-wrap:wrap;gap:14px">{tc}</div>
 </div>''')
 
-# 07 pessoas
+# 07 pessoas (colagem de equipes)
+def cell(f, pos="50% 50%"):
+    return f'<div style="border-radius:14px;background:#ccc url({IMG}/{f}) {pos}/cover"></div>'
+grid = (f'<div style="display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:330px 330px;gap:10px">'
+        f'<div style="grid-column:1 / span 2;border-radius:14px;background:#ccc url({IMG}/e-roda.jpg) 50% 40%/cover"></div>'
+        + cell("e-selfie.jpg", "35% 40%") + cell("e-kaizen2.jpg", "60% 50%") + cell("equipe-portugal.jpg", "45% 60%") + cell("e-vsm.jpg", "25% 60%")
+        + '</div>')
 page(7, "light", f'''
-<div style="display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:20px">
 {kicker("O MAIS IMPORTANTE", DARK, YEL)}
-{h2("Nenhum desses números é nosso. É das pessoas que fizeram acontecer.", 54)}
-{foto("equipe-portugal.jpg", 430, "50% 55%", "Formação de líderes, Portugal, outubro de 2026")}
-<div style="font-size:28px;line-height:1.45;color:#3F3F3F">Obrigado a cada líder, operador e diretor que abriu a porta da fábrica para a melhoria contínua.</div>
+{h2("Nenhum desses números é nosso. É das pessoas que fizeram acontecer.", 48)}
+{grid}
+<div style="font-size:24px;line-height:1.4;color:#3F3F3F">Obrigado a cada líder, operador e diretor que abriu a porta da fábrica para a melhoria contínua.</div>
 </div>''')
 
 # 08 2027
 fr = [("Plataforma de OEE Produlean", "Software próprio para enxergar paradas e perdas em tempo real"),
-      ("Mais parcerias de consultoria", "Um time maior para atender com excelência em mais frentes"),
+      ("Mais parcerias", "Um time maior para atender com excelência em mais frentes"),
       ("Trilha Analista de Melhoria Contínua", "Primeiras turmas com a SATC")]
 fc = "".join(
     f'<div style="display:flex;gap:20px;align-items:flex-start"><div style="flex:0 0 14px;height:14px;margin-top:14px;background:{YEL};border-radius:3px"></div>'
