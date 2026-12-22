@@ -31,7 +31,7 @@ page(2, "dark", f'''
 {kicker("O ANO EM NÚMEROS")}
 <div style="display:flex;gap:16px">{stat("18", "empresas atendidas")}{stat("2", "países: Brasil e Portugal")}</div>
 <div style="display:flex;gap:16px">{stat("+1.800", "horas de presença no gemba", size=96)}</div>
-<div style="display:flex;gap:16px">{stat("18", "atendimentos individuais a empresários")}{stat("6", "especialistas no time Produlean", size=110)}</div>
+<div style="display:flex;gap:16px">{stat("18", "atendimentos individuais a empresários")}{stat("5+1", "especialistas: 5 no time e 1 que chega em 2027", size=96)}</div>
 </div>''')
 
 # 03 no gemba
@@ -64,7 +64,7 @@ page(4, "dark", f'''
 # 05 destaques: cases já publicados (Plascin e Moldemaq) + treinamentos (Trello)
 res = [("+198,9%", "de produtividade por operador no kaizen do acabamento", "Indústria de plásticos"),
        ("+52%", "de capacidade na montagem: de 520 para 792 máquinas por ano", "Fabricante de máquinas"),
-       ("−67%", "de mão de obra no início do processo de capas e lâminas, depois de um kaizen", "Indústria de base florestal"),
+       ("+200%", "de produtividade no início do processo de capas e lâminas, depois de um kaizen de fluxo", "Indústria de base florestal"),
        ("+50", "treinamentos e turmas: GD, 5S, kanban, kaizen, A3, Lean Thinking", "Em 2026")]
 cards = "".join(
     f'<div style="background:#FFFFFF;border-radius:18px;padding:20px 26px;display:flex;flex-direction:column;gap:4px">'
@@ -84,7 +84,7 @@ time = [("Maicon Oliveira", "t-maicon.jpg", "Sócio · Lean Manufacturing", "Kai
         ("Vitor Hugo", "t-vitor.jpg", "Analista · Lean, SGQ e Six Sigma", "Master Black Belt Lean Seis Sigma; pós em Produção, Qualidade e Segurança do Trabalho", ""),
         ("Milton Sakahara", "t-milton.jpg", "Gestão de estoques e PCP Lean", "33 anos de experiência, Toyota do Brasil; instrutor certificado pela Toyota do Japão", ""),
         ("Rogério Glaser", "t-rogerio.jpg", "TPM", "Instrutor internacional formado no Japão; mestre pela FGV-SP; autor de A Fantástica Revolução dos 100 Dias", ""),
-        ("Sidney Satake", "t-sidney.jpg", "Consultor sênior · Lean", "Toyota do Brasil e Hyundai-CAOA; Sistema Toyota de Produção desde 2001", "NOVO MEMBRO")]
+        ("Sidney Satake", "t-sidney.jpg", "Consultor sênior · Lean", "Toyota do Brasil e Hyundai-CAOA; Sistema Toyota de Produção desde 2001", "NOVO PARCEIRO EM 2027")]
 def avatar(n, f):
     if f:
         return f'<div style="flex:0 0 104px;height:104px;border-radius:50%;background:#555 url({IMG}/{f}) 50% 30%/cover;border:3px solid {YEL}"></div>'
@@ -100,8 +100,8 @@ def card(n, f, r, d, tag):
 tc = "".join(card(*x) for x in time)
 page(6, "dark", f'''
 <div style="display:flex;flex-direction:column;gap:20px">
-{kicker("UM TIME QUE CRESCEU")}
-{h2(f"Seis especialistas <span style='color:{YEL}'>presentes no gemba</span>", 54)}
+{kicker("UM TIME QUE CRESCE")}
+{h2(f"Cinco especialistas no gemba. <span style='color:{YEL}'>Em 2027, chega o sexto.</span>", 50)}
 <div style="display:flex;flex-wrap:wrap;gap:14px">{tc}</div>
 </div>''')
 
@@ -109,8 +109,8 @@ page(6, "dark", f'''
 def cell(f, pos="50% 50%"):
     return f'<div style="border-radius:14px;background:#ccc url({IMG}/{f}) {pos}/cover"></div>'
 grid = (f'<div style="display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:330px 330px;gap:10px">'
-        f'<div style="grid-column:1 / span 2;border-radius:14px;background:#ccc url({IMG}/e-roda.jpg) 50% 40%/cover"></div>'
-        + cell("e-selfie.jpg", "35% 40%") + cell("e-kaizen2.jpg", "60% 50%") + cell("equipe-portugal.jpg", "45% 60%") + cell("e-vsm.jpg", "25% 60%")
+        + cell("e-roda.jpg", "50% 40%") + cell("e-gd.jpg", "40% 50%") + cell("equipe-portugal.jpg", "30% 60%")
+        + cell("e-5s.jpg", "40% 50%") + cell("e-procer.jpg", "40% 50%") + cell("e-camisetas.jpg", "50% 50%")
         + '</div>')
 page(7, "light", f'''
 <div style="display:flex;flex-direction:column;gap:20px">
